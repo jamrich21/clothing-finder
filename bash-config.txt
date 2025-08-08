@@ -1,0 +1,9 @@
+git config --global user.name "jamaal rich"
+git config --global user.email "jamaalprichards@gmail.com"
+
+git init
+git add .
+git commit -m "First commit"
+git branch -M main
+git remote add origin https://github.com/jamrich21/clothing-finder.git
+git push -u origin main
